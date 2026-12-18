@@ -100,10 +100,10 @@ def render(name: str, runs: dict) -> None:
         c = Image.new("RGB", (tw, th), (16, 18, 22))
         d = ImageDraw.Draw(c)
         done_now = sum(r["success"] and t >= ends[k] for k, (_, r) in runs.items())
-        d.text((14, 10), f"Clef-Flash alone, 20 tasks, cameras only:  {done_now}/20 done", font=title,
+        d.text((14, 10), f"Clef-Flash alone, 20 tasks, cubes found from the cameras:  {done_now}/20 done", font=title,
                fill=(240, 241, 245))
         speed = "real speed" if t <= real_s else f"fast forward {fast:.0f}x"
-        d.text((14, 48), f"4 kinds of task x 5 table layouts, all run at once.  robot time {min(t, max(ends.values())):5.1f} s  ({speed})",
+        d.text((14, 48), f"4 kinds of task x 5 table layouts, each run on its own, shown side by side.  robot time {min(t, max(ends.values())):5.1f} s  ({speed})",
                font=head, fill=(170, 175, 185))
         for j, seed in enumerate(SEEDS):
             d.text((LEFT + j * (PW + GAP) + 6, TOP + 6), f"Layout {seed}", font=head, fill=(210, 212, 218))
