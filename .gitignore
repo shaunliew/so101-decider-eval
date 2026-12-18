@@ -1,0 +1,15 @@
+.venv*/
+__pycache__/
+# generated outputs (rebuild with the commands in README.md)
+so101_data/report*.html
+so101_data/report*.txt
+so101_data/summary*.json
+so101_data/time_to_success*.svg
+so101_data/clef_done_debug.*
+so101_data/*.log
+so101_data/frame_*.jpg
+# showcase videos are committed; old renders are not
+so101_data/videos/old/
+*.png
+so101_data/walkthrough/
+so101_data/walkthrough.html

@@ -1,0 +1,16 @@
+<p>20 tries per setup. <b>The combo won 19 of 20, like Qwen alone, and was 2.6 times faster</b> (133 s against 344 s). Clef-Flash alone won 0 of 20 with the claims-success line, and 12 of 20 with the attempts-only line: it got the cubes right in 19 but often never said done.</p>
+<!--videos-->
+<h3>Watch</h3>
+<p class="sub">A red banner marks the moment the test moves a cube.</p>
+<h3>Set order: only the combo wins</h3>
+<p class="sub">Clef-Flash alone has the right order by 36 s but never stops. Qwen alone puts blue in before yellow, so the order is wrong. The combo wins at 206 s.</p>
+<video controls muted playsinline preload="metadata" src="videos/s1_order_surprise.mp4"></video>
+<h3>All four cubes: same result, less waiting</h3>
+<p class="sub">Clef-Flash alone fills the box by 31 s but never stops. The combo wins at 166 s; Qwen alone at 392 s.</p>
+<video controls muted playsinline preload="metadata" src="videos/s2_all_surprise.mp4"></video>
+<h3>A task never used while tuning: every cube except one</h3>
+<p class="sub">All three win: Clef-Flash alone 27 s, combo 119 s, Qwen alone 377 s.</p>
+<video controls muted playsinline preload="metadata" src="videos/s3_unseen_except.mp4"></video>
+<h3>The one try the combo lost</h3>
+<p class="sub">Clef-Flash repeats a cube, so the combo asks Qwen. Qwen runs out of its 2,048 tokens, and the answer read from its unfinished reasoning is "done", with an empty box. Qwen alone wins this try at 412 s.</p>
+<video controls muted playsinline preload="metadata" src="videos/s4_combo_failure.mp4"></video>

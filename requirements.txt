@@ -1,0 +1,7 @@
+# SO-101 tabletop sim (lerobot/so101-tabletop-mujoco @ 4684f50). Its env.py needs MjSpec attach,
+# which needs mujoco 3.3.7. Python 3.12.
+mujoco==3.3.7
+gymnasium>=1.0
+numpy
+huggingface_hub
+pillow
